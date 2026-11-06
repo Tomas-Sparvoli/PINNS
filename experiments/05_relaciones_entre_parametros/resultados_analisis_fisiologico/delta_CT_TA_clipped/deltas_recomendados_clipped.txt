@@ -1,0 +1,18 @@
+BANDAS DE TOLERANCIA BASADAS EN PREDICCIONES OOF CLIPPED A [0,1]
+======================================================================
+
+P75
+delta_CT = 0.156040
+delta_TA = 0.196387
+
+P80 - candidato principal
+delta_CT = 0.181942
+delta_TA = 0.219915
+
+P90
+delta_CT = 0.283435
+delta_TA = 0.275392
+
+P95
+delta_CT = 0.353217
+delta_TA = 0.322830

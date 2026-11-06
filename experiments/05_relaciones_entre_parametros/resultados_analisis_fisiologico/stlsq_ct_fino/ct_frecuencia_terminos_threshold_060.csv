@@ -1,0 +1,16 @@
+term,folds_presentes,frecuencia
+z_OQ*z_SQ,5,1.0
+z_MFDR_L_s2*z_SQ,4,0.8
+z_OQ,4,0.8
+z_SPL_dB^2,4,0.8
+z_SQ*z_ACFL_mL_s,4,0.8
+z_SQ*z_SPL_dB,4,0.8
+z_SQ^2,4,0.8
+z_MFDR_L_s2*z_SPL_dB,3,0.6
+z_OQ*z_SPL_dB,3,0.6
+z_OQ^2,3,0.6
+z_SQ,3,0.6
+z_F0_Hz*z_SQ,2,0.4
+z_SQ*z_H1H2_dB,2,0.4
+z_ACFL_mL_s,1,0.2
+z_SPL_dB,1,0.2

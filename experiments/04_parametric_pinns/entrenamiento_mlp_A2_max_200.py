@@ -147,7 +147,7 @@ A2_FACTOR = (
 
 # Peso de la loss fisica
 
-LAMBDA_A2_MAX = 0.0
+LAMBDA_A2_MAX = 1.0
 
 
 # ============================================================
@@ -516,7 +516,7 @@ def calculate_A2_numpy(
     )
 
 
-    return A2
+    return A2  #nos devuelve un array de forma (N,) con los valores de A2 calculados a partir de las activaciones LCA, TA y CT.
 
 
 # ============================================================
@@ -539,7 +539,7 @@ A2_real_val = A2_real_all[
 A2_real_test = A2_real_all[
     test_idx
 ]
-
+# calculamos el area a partir de las activaciones reales para cada conjunto de datos (train, validation y test) usando la función calculate_A2_numpy. Esto nos permite evaluar cómo se comporta el modelo en términos de la restricción física A2 <= Ag_max y diagnosticar posibles violaciones o inconsistencias en los datos.
 
 def print_A2_diagnostics(
     name,
@@ -686,6 +686,13 @@ print_A2_diagnostics(
     Ag_max_test,
 )
 
+#calculamos los valores reales de la área glótica A2 a partir de las activaciones reales (LCA, TA, CT) para cada conjunto de datos 
+# (train, validation y test) usando la función calculate_A2_numpy. 
+# Luego, imprimimos un diagnóstico que muestra estadísticas sobre los valores de A2, 
+# incluyendo el mínimo, máximo, media y mediana, así como la cantidad de casos donde 
+# A2 es negativo (cierre/sobreaducción), donde A2 está dentro del rango permitido (0 <= A2 <= Ag_max) 
+# y donde A2 excede Ag_max (casos penalizados). Esto nos permite evaluar la consistencia física de los 
+# datos y detectar posibles violaciones de la restricción A2 <= Ag_max.
 
 # ============================================================
 # 13. TENSORES

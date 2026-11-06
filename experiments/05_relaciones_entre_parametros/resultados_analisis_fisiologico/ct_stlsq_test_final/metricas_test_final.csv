@@ -1,0 +1,2 @@
+threshold,n_development,n_test,n_terms,test_R2,test_MAE,test_RMSE,CT_pred_min,CT_pred_max,predicciones_fuera_0_1,porcentaje_fuera_0_1,SSE_total
+0.6,516,91,9,0.4910170315789596,0.09537633093195647,0.18049676237971984,-0.04507975760964961,1.4970994911113251,3,3.2967032967032965,2.964696391890055

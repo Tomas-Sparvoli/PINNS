@@ -1,0 +1,130 @@
+from pathlib import Path
+
+import numpy as np
+import matplotlib.pyplot as plt
+
+from scipy.io import loadmat
+
+
+# ============================================================
+# RUTA AL .MAT
+# ============================================================
+
+MAT_PATH = Path(
+    r"C:\Users\sparv\OneDrive\Escritorio\PhonationModel"
+) / "dataset_sintetico_200_completo.mat"
+
+
+# ============================================================
+# CARGAR ARCHIVO
+# ============================================================
+
+data = loadmat(
+    MAT_PATH
+)
+
+
+# ============================================================
+# EXTRAER SEÑALES
+# ============================================================
+
+Ag_signals = data[
+    "Ag_signals"
+]
+
+fs = float(
+    np.squeeze(
+        data["fs"]
+    )
+)
+
+
+print(
+    "Shape Ag_signals:",
+    Ag_signals.shape
+)
+
+print(
+    "Frecuencia de muestreo:",
+    fs,
+    "Hz"
+)
+
+
+# ============================================================
+# EJE TEMPORAL
+# ============================================================
+
+n_samples = Ag_signals.shape[0]
+
+
+time = (
+    np.arange(
+        n_samples
+    )
+    / fs
+)
+
+
+# ============================================================
+# PRIMERA SEÑAL
+# ============================================================
+
+plt.figure(
+    figsize=(10, 5)
+)
+
+plt.plot(
+    time,
+    Ag_signals[:, 0]
+)
+
+plt.xlabel(
+    "Tiempo [s]"
+)
+
+plt.ylabel(
+    "Área glótica [cm²]"
+)
+
+plt.title(
+    "Área glótica - Simulación 1"
+)
+
+plt.grid()
+
+plt.tight_layout()
+
+plt.show()
+
+
+# ============================================================
+# SEGUNDA SEÑAL
+# ============================================================
+
+plt.figure(
+    figsize=(10, 5)
+)
+
+plt.plot(
+    time,
+    Ag_signals[:, 1]
+)
+
+plt.xlabel(
+    "Tiempo [s]"
+)
+
+plt.ylabel(
+    "Área glótica [cm²]"
+)
+
+plt.title(
+    "Área glótica - Simulación 2"
+)
+
+plt.grid()
+
+plt.tight_layout()
+
+plt.show()

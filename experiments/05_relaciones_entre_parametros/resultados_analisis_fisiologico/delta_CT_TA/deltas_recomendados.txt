@@ -1,0 +1,14 @@
+CANDIDATOS PARA BANDAS DE TOLERANCIA
+============================================================
+
+P80:
+delta_CT = 0.187152
+delta_TA = 0.223862
+
+P90:
+delta_CT = 0.292536
+delta_TA = 0.279266
+
+P95:
+delta_CT = 0.361622
+delta_TA = 0.324551
