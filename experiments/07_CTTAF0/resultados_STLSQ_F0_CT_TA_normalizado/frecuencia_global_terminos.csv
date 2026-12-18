@@ -1,0 +1,6 @@
+Term,Selections,TotalModels,FrequencyPercent
+z_CT,50,50,100.0
+z_TA,19,50,38.0
+z_CT*z_TA,18,50,36.0
+z_CT^2,15,50,30.0
+z_TA^2,10,50,20.0
